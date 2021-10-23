@@ -6,14 +6,5 @@ php artisan vendor:publish --provider="rohsyl\OmegaCore\ServiceProvider" --tag="
 
 # Getting started
 
-Clone this repository
-```
-git clone git@github.com:rohsyl/omega-eros.git
-```
-
-Install dependencies with composer
-```
-composer install
-```
-
 Follow installation guide
+- [Guide](https://github.com/rohsyl/omega-eros/wiki/Installation-guide)
