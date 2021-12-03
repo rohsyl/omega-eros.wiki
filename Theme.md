@@ -164,3 +164,8 @@ Uninstall the active theme
 ```
 php artisan omega:theme-install --uninstall
 ```
+
+Publish theme assets
+```
+php artisan omega:theme-publish
+```
