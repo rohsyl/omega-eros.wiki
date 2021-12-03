@@ -1,8 +1,6 @@
 Ultimate guide about omega theme.
 
-# Theme
-
-## Use a theme
+# Use a theme
 
 How to define the theme in use.
 
@@ -40,7 +38,7 @@ Install the theme :
 php artisan omega:theme-install
 ```
 
-## Create a theme
+# Create a theme
 
 In this section, you will learn how to create a theme for Omega
 
@@ -50,11 +48,11 @@ In this guide, we will name our theme `eros`.
 
 > Don't forget to replace every occurence of `eros` by the name of your theme.
 
-### Directory
+## Directory
 
 You need to create a directory called `eros` in the `/resources/theme` directory.
 
-### Hierarchy
+## Hierarchy
 
 Then you will have to create the following files and directories.
 
@@ -76,7 +74,7 @@ Then you will have to create the following files and directories.
 
 > You will had to put all your assets (js and css) in the assets directory. (Mandatory)
 
-### Installer
+## Installer
 This file allow you give all information to the theme installer and do action after the installation of the theme.
 ```
 <?php
@@ -104,11 +102,11 @@ here you can set all data about your theme (title, descriptions, colors, ...
 
 The `postInstall` method is called after the theme is installed. You can put any code you want in there. It's also used to create the `WidgetArea` (see the WidgetArea section below). The `postInstall()` method is optional.
 
-### Views
+## Views
 
 You need to set the content of 3 views (header, index, footer)
 
-#### Header
+### Header
 
 Here is an exemple :
 
@@ -145,15 +143,15 @@ Here is an exemple :
 
 > You can change everything in this file to match your needs.
 
-#### Index
+### Index
 
 TODO
 
-#### Footer
+### Footer
 
 TODO
 
-## Usefull commands
+# Usefull commands
 
 Install the active theme
 ```
