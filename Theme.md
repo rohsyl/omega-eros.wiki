@@ -23,17 +23,22 @@ public function register()
 // ...
 ```
 
-You will have to use the OmegaTheme facade to configure the theme.
+You will have to use the `OmegaTheme` facade to configure the theme.
 
 - First, call the `OmegaTheme::setThemePath` method and provide the **absolute** path to the theme directory (usually you put your theme in the `resources` directory as follow : `/resources/theme/[your-theme-name]`
 
-- You need to set the path to the installer file of the theme by calling the `OmegaTheme::setInstallerPath` method and pass the **relative** path of your theme installer file (usually `install/install.php`)
+- You **must **set the path to the installer file of the theme by calling the `OmegaTheme::setInstallerPath` method and pass the **relative** path of your theme installer file (usually `install/install.php`)
 
-- You need to set the path to the template register file by calling the `OmegaTheme::setTemplateRegisterPath` method and pass the **relative** path of the file (usually `template/register.php`)
+- You **can** set the path to the template register file by calling the `OmegaTheme::setTemplateRegisterPath` method and pass the **relative** path of the file (usually `template/register.php`)
 
-- You need to set the path to the function file by calling the `OmegaTheme::setFunctionPath` method and pass the **relative** path of the file (usually `functions.php`)
+- You `can` set the path to the function file by calling the `OmegaTheme::setFunctionPath` method and pass the **relative** path of the file (usually `functions.php`)
 
-Your theme is now fully configured and ready te be used by Omega.
+Your theme is now fully configured and ready te be installed in Omega.
+
+Install the theme : 
+```
+php artisan omega:theme-install
+```
 
 ## Create a theme
 
@@ -71,7 +76,7 @@ Then you will have to create the following files and directories.
 
 > You will had to put all your assets (js and css) in the assets directory. (Mandatory)
 
-### Installation
+### Installer
 This file allow you give all information to the theme installer and do action after the installation of the theme.
 ```
 <?php
@@ -139,3 +144,28 @@ Here is an exemple :
 ```
 
 > You can change everything in this file to match your needs.
+
+#### Index
+
+TODO
+
+#### Footer
+
+TODO
+
+## Usefull commands
+
+Install the active theme
+```
+php artisan omega:theme-install
+```
+
+Re-install the active theme
+```
+php artisan omega:theme-install --reinstall
+```
+
+Uninstall the active theme
+```
+php artisan omega:theme-install --uninstall
+```
