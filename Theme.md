@@ -148,6 +148,30 @@ TODO
 
 TODO
 
+# Component template
+
+You can override the view of any component !
+
+In your file `/template/register.php`, add the following code :
+```
+<?php
+use rohsyl\OmegaCore\Utils\Overt\Theme\Component\Template;
+
+/**
+ * @var Template
+ */
+return Template::For('templated-hielo')
+    ->registerComponentTemplateView('text', 'display', '1.0.0', 'theme::template.text.textSuperStylish', 'Text on 3 column')
+    ;
+```
+
+For each view you want to add a template, chain call the method `registerComponentTemplateView` with the following parameters : 
+1. the name of the plugin
+2. the name of the view (in the plugin code), by default it's display
+3. the version of the plugin when you created the view
+4. the new view 
+5. the label that will be displayed in the admin ui
+
 # Usefull commands
 
 Install the active theme
