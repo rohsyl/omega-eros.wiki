@@ -4,7 +4,7 @@ In this section, you will find all informations about the installation, the migr
 
 ## Requirement
 
-Omega-Eros use laravel 8.0, you must check out the requirement of [laravel](https://laravel.com/docs/8.x/deployment#server-requirements)
+Omega-Eros use laravel 9.0, you must check out the requirement of [laravel](https://laravel.com/docs/9.x/deployment#server-requirements)
 
 ## Install
 
